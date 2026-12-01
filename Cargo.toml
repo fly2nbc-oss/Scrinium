@@ -41,7 +41,7 @@ zip = { version = "9", default-features = false, features = ["deflate-flate2"] }
 
 # Writes properties for Windows Search into images (property system as in Explorer).
 [target.'cfg(windows)'.dependencies]
-windows = { version = "0.58", features = [
+windows = { version = "0.62", features = [
     "Win32_Foundation",
     "Win32_Storage_EnhancedStorage",
     "Win32_System_Com",
