@@ -31,7 +31,7 @@ sha2 = "0.11"
 # System language as the default for the UI.
 sys-locale = "0.3.2"
 tar = "0.4.46"
-toml = "0.8"
+toml = "1.1"
 # native-certs: the system's root certificates, so downloads also work behind antivirus software
 # or proxies that inspect HTTPS with their own certificate authority.
 ureq = { version = "2", features = ["json", "native-certs"] }
