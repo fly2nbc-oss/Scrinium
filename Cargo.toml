@@ -22,7 +22,7 @@ llama-cpp-2 = { version = "0.1.160", default-features = false, features = ["comm
 lopdf = { version = "0.46", default-features = false }
 pdfium-render = { version = "0.8", default-features = false, features = ["thread_safe", "image", "pdfium_latest"] }
 regex = "1.13.1"
-rfd = "0.15"
+rfd = "0.18"
 serde = { version = "1.0.229", features = ["derive"] }
 # preserve_order: the field order of the JSON schema sets the order in which the AI answers.
 serde_json = { version = "1.0.152", features = ["preserve_order"] }
